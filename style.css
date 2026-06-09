@@ -1,0 +1,62 @@
+#cf_settings_container .cf-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+#cf_settings_container .cf-row label {
+    min-width: 90px;
+}
+
+#cf_settings_container #cf_active_select {
+    flex: 1;
+}
+
+#cf_fonts_list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+#cf_fonts_list .cf-font-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.1));
+    border-radius: 4px;
+}
+
+#cf_fonts_list .cf-font-text {
+    flex: 1;
+    min-width: 0;
+}
+
+#cf_fonts_list .cf-font-preview {
+    font-size: 1.05em;
+    line-height: 1.2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#cf_fonts_list .cf-font-meta {
+    font-size: 0.8em;
+    opacity: 0.7;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#cf_fonts_list .cf-row-buttons {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+#cf_fonts_list .menu_button.cf-active {
+    color: var(--golden, #d4af37);
+}
